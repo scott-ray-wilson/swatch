@@ -1,0 +1,107 @@
+---
+version: 2.0.0
+title: html for the comprehensive fixture
+file: ./test/swatch_snapshot_test.gleam
+test_name: comprehensive_html_snapshot_test
+---
+<span class="hl-comment">/* Comprehensive test fixture */</span>
+<span class="hl-at-rule">@import</span> <span class="hl-string">&quot;reset.css&quot;</span><span class="hl-punctuation">;</span>
+
+<span class="hl-at-rule">@property</span> <span class="hl-variable">--brand-color</span> <span class="hl-punctuation">{</span>
+  <span class="hl-property">syntax</span><span class="hl-punctuation">:</span> <span class="hl-string">&quot;&lt;color&gt;&quot;</span><span class="hl-punctuation">;</span>
+  <span class="hl-property">inherits</span><span class="hl-punctuation">:</span> <span class="hl-keyword">false</span><span class="hl-punctuation">;</span>
+  <span class="hl-property">initial-value</span><span class="hl-punctuation">:</span> <span class="hl-keyword">red</span><span class="hl-punctuation">;</span>
+<span class="hl-punctuation">}</span>
+
+<span class="hl-at-rule">@media</span> <span class="hl-punctuation">(</span><span class="hl-property">max-width</span><span class="hl-punctuation">:</span> <span class="hl-number">600</span><span class="hl-unit">px</span><span class="hl-punctuation">)</span> <span class="hl-punctuation">{</span>
+  <span class="hl-class">.btn</span><span class="hl-punctuation">,</span> <span class="hl-id">#header</span> <span class="hl-operator">&gt;</span> <span class="hl-selector">a</span><span class="hl-punctuation">[</span><span class="hl-attribute">type</span><span class="hl-operator">=</span><span class="hl-string">&quot;text&quot;</span><span class="hl-punctuation">]</span> <span class="hl-punctuation">{</span>
+    <span class="hl-property">color</span><span class="hl-punctuation">:</span> <span class="hl-hex">#f00</span><span class="hl-punctuation">;</span>
+    <span class="hl-variable">--brand</span><span class="hl-punctuation">:</span> <span class="hl-function">rgb</span><span class="hl-punctuation">(</span><span class="hl-number">255</span><span class="hl-punctuation">,</span> <span class="hl-number">0</span><span class="hl-punctuation">,</span> <span class="hl-number">0</span><span class="hl-punctuation">)</span><span class="hl-punctuation">;</span>
+    <span class="hl-property">padding</span><span class="hl-punctuation">:</span> <span class="hl-number">10</span><span class="hl-unit">px</span> <span class="hl-number">1.5</span><span class="hl-unit">em</span><span class="hl-punctuation">;</span>
+    <span class="hl-property">background</span><span class="hl-punctuation">:</span> <span class="hl-function">url</span><span class="hl-punctuation">(</span><span class="hl-string">&quot;bg.png&quot;</span><span class="hl-punctuation">)</span><span class="hl-punctuation">;</span>
+    <span class="hl-property">z-index</span><span class="hl-punctuation">:</span> <span class="hl-number">1e3</span> <span class="hl-important">!important</span><span class="hl-punctuation">;</span>
+  <span class="hl-punctuation">}</span>
+<span class="hl-punctuation">}</span>
+
+<span class="hl-selector">a</span><span class="hl-pseudo">:hover</span><span class="hl-pseudo">::before</span> <span class="hl-punctuation">{</span>
+  <span class="hl-property">content</span><span class="hl-punctuation">:</span> <span class="hl-string">&quot;→&quot;</span><span class="hl-punctuation">;</span>
+  <span class="hl-property">width</span><span class="hl-punctuation">:</span> <span class="hl-function">calc</span><span class="hl-punctuation">(</span><span class="hl-number">100</span><span class="hl-unit">%</span> <span class="hl-operator">-</span> <span class="hl-number">20</span><span class="hl-unit">px</span><span class="hl-punctuation">)</span><span class="hl-punctuation">;</span>
+<span class="hl-punctuation">}</span>
+
+<span class="hl-at-rule">@supports</span> <span class="hl-punctuation">(</span><span class="hl-property">display</span><span class="hl-punctuation">:</span> <span class="hl-keyword">grid</span><span class="hl-punctuation">)</span> <span class="hl-keyword">and</span> <span class="hl-punctuation">(</span><span class="hl-property">color</span><span class="hl-punctuation">:</span> <span class="hl-keyword">red</span><span class="hl-punctuation">)</span> <span class="hl-punctuation">{</span>
+  <span class="hl-class">.grid</span> <span class="hl-punctuation">{</span> <span class="hl-property">display</span><span class="hl-punctuation">:</span> <span class="hl-keyword">grid</span><span class="hl-punctuation">;</span> <span class="hl-punctuation">}</span>
+<span class="hl-punctuation">}</span>
+
+<span class="hl-comment">/* === Edge cases beyond the basic fixture === */</span>
+
+<span class="hl-comment">&lt;!--</span>
+<span class="hl-comment">--&gt;</span>
+<span class="hl-at-rule">@import</span> <span class="hl-string">&#39;theme.css&#39;</span><span class="hl-punctuation">;</span>
+<span class="hl-at-rule">@namespace</span> <span class="hl-keyword">svg</span> <span class="hl-function">url</span><span class="hl-punctuation">(</span><span class="hl-string">http://example.com/svg</span><span class="hl-punctuation">)</span><span class="hl-punctuation">;</span>
+<span class="hl-at-rule">@layer</span> <span class="hl-keyword">base</span><span class="hl-punctuation">.</span><span class="hl-keyword">tokens</span><span class="hl-punctuation">,</span> <span class="hl-keyword">components</span><span class="hl-punctuation">;</span>
+
+<span class="hl-at-rule">@property</span> <span class="hl-variable">---triple</span> <span class="hl-punctuation">{</span>
+  <span class="hl-property">syntax</span><span class="hl-punctuation">:</span> <span class="hl-string">&quot;*&quot;</span><span class="hl-punctuation">;</span>
+  <span class="hl-property">inherits</span><span class="hl-punctuation">:</span> <span class="hl-keyword">false</span><span class="hl-punctuation">;</span>
+<span class="hl-punctuation">}</span>
+
+<span class="hl-at-rule">@font-face</span> <span class="hl-punctuation">{</span>
+  <span class="hl-property">src</span><span class="hl-punctuation">:</span> <span class="hl-function">url</span><span class="hl-punctuation">(</span><span class="hl-string">/fonts/foo.woff2</span><span class="hl-punctuation">)</span><span class="hl-punctuation">;</span>
+  <span class="hl-property">unicode-range</span><span class="hl-punctuation">:</span> <span class="hl-keyword">U+0025-00FF</span><span class="hl-punctuation">,</span> <span class="hl-keyword">U+1F6??</span><span class="hl-punctuation">;</span>
+<span class="hl-punctuation">}</span>
+
+<span class="hl-at-rule">@page</span> <span class="hl-pseudo">:first</span> <span class="hl-punctuation">{</span>
+  <span class="hl-property">margin</span><span class="hl-punctuation">:</span> <span class="hl-number">1</span><span class="hl-unit">cm</span><span class="hl-punctuation">;</span>
+<span class="hl-punctuation">}</span>
+
+<span class="hl-at-rule">@media</span> <span class="hl-punctuation">(</span><span class="hl-number">400</span><span class="hl-unit">px</span> <span class="hl-operator">&lt;=</span> <span class="hl-property">width</span> <span class="hl-operator">&lt;=</span> <span class="hl-number">600</span><span class="hl-unit">px</span><span class="hl-punctuation">)</span> <span class="hl-punctuation">{</span>
+  <span class="hl-selector">*</span> <span class="hl-punctuation">{</span> <span class="hl-property">box-sizing</span><span class="hl-punctuation">:</span> <span class="hl-keyword">border-box</span><span class="hl-punctuation">;</span> <span class="hl-punctuation">}</span>
+<span class="hl-punctuation">}</span>
+
+<span class="hl-class">.numbers</span> <span class="hl-punctuation">{</span>
+  <span class="hl-property">margin</span><span class="hl-punctuation">:</span> <span class="hl-number">.5</span><span class="hl-unit">em</span> <span class="hl-number">-2</span><span class="hl-unit">px</span> <span class="hl-number">+1.5e-3</span><span class="hl-unit">rem</span><span class="hl-punctuation">;</span>
+<span class="hl-punctuation">}</span>
+
+<span class="hl-selector">li</span><span class="hl-pseudo">:nth-child</span><span class="hl-punctuation">(</span><span class="hl-number">2</span><span class="hl-unit">n</span><span class="hl-number">+1</span><span class="hl-punctuation">)</span> <span class="hl-punctuation">{</span> <span class="hl-property">color</span><span class="hl-punctuation">:</span> <span class="hl-keyword">red</span><span class="hl-punctuation">;</span> <span class="hl-punctuation">}</span>
+<span class="hl-selector">li</span><span class="hl-pseudo">:nth-child</span><span class="hl-punctuation">(</span><span class="hl-selector">n</span><span class="hl-number">+1</span><span class="hl-punctuation">)</span> <span class="hl-punctuation">{</span> <span class="hl-property">color</span><span class="hl-punctuation">:</span> <span class="hl-keyword">red</span><span class="hl-punctuation">;</span> <span class="hl-punctuation">}</span>
+<span class="hl-selector">li</span><span class="hl-pseudo">:nth-child</span><span class="hl-punctuation">(</span><span class="hl-selector">odd</span><span class="hl-punctuation">)</span> <span class="hl-punctuation">{</span> <span class="hl-property">color</span><span class="hl-punctuation">:</span> <span class="hl-keyword">red</span><span class="hl-punctuation">;</span> <span class="hl-punctuation">}</span>
+<span class="hl-selector">li</span><span class="hl-pseudo">:nth-child</span><span class="hl-punctuation">(</span><span class="hl-number">-2</span><span class="hl-unit">n-1</span><span class="hl-punctuation">)</span> <span class="hl-punctuation">{</span> <span class="hl-property">color</span><span class="hl-punctuation">:</span> <span class="hl-keyword">red</span><span class="hl-punctuation">;</span> <span class="hl-punctuation">}</span>
+
+<span class="hl-selector">svg</span><span class="hl-operator">|</span><span class="hl-selector">circle</span> <span class="hl-punctuation">{</span> <span class="hl-property">fill</span><span class="hl-punctuation">:</span> <span class="hl-keyword">red</span><span class="hl-punctuation">;</span> <span class="hl-punctuation">}</span>
+<span class="hl-selector">col</span> <span class="hl-operator">||</span> <span class="hl-selector">td</span> <span class="hl-punctuation">{</span> <span class="hl-property">background</span><span class="hl-punctuation">:</span> <span class="hl-keyword">blue</span><span class="hl-punctuation">;</span> <span class="hl-punctuation">}</span>
+
+<span class="hl-class">.parent</span> <span class="hl-punctuation">{</span>
+  <span class="hl-property">color</span><span class="hl-punctuation">:</span> <span class="hl-keyword">red</span><span class="hl-punctuation">;</span>
+  <span class="hl-selector">&amp;</span> <span class="hl-class">.child</span> <span class="hl-punctuation">{</span> <span class="hl-property">color</span><span class="hl-punctuation">:</span> <span class="hl-keyword">blue</span><span class="hl-punctuation">;</span> <span class="hl-punctuation">}</span>
+  <span class="hl-pseudo">:hover</span> <span class="hl-punctuation">{</span> <span class="hl-property">color</span><span class="hl-punctuation">:</span> <span class="hl-keyword">green</span><span class="hl-punctuation">;</span> <span class="hl-punctuation">}</span>
+  <span class="hl-selector">span</span> <span class="hl-punctuation">{</span> <span class="hl-property">color</span><span class="hl-punctuation">:</span> <span class="hl-keyword">purple</span><span class="hl-punctuation">;</span> <span class="hl-punctuation">}</span>
+  <span class="hl-punctuation">[</span><span class="hl-attribute">data-foo</span><span class="hl-operator">=</span><span class="hl-attribute-value">bar</span> <span class="hl-attribute-flag">i</span><span class="hl-punctuation">]</span> <span class="hl-punctuation">{</span> <span class="hl-property">color</span><span class="hl-punctuation">:</span> <span class="hl-keyword">orange</span><span class="hl-punctuation">;</span> <span class="hl-punctuation">}</span>
+  <span class="hl-id">#id-child</span> <span class="hl-punctuation">{</span> <span class="hl-property">color</span><span class="hl-punctuation">:</span> <span class="hl-keyword">pink</span><span class="hl-punctuation">;</span> <span class="hl-punctuation">}</span>
+<span class="hl-punctuation">}</span>
+
+<span class="hl-class">.grid-container</span> <span class="hl-punctuation">{</span>
+  <span class="hl-property">grid-template-columns</span><span class="hl-punctuation">:</span> <span class="hl-punctuation">[</span><span class="hl-keyword">start</span><span class="hl-punctuation">]</span> <span class="hl-number">1</span><span class="hl-unit">fr</span> <span class="hl-punctuation">[</span><span class="hl-keyword">end</span><span class="hl-punctuation">]</span><span class="hl-punctuation">;</span>
+<span class="hl-punctuation">}</span>
+
+<span class="hl-at-rule">@supports</span> <span class="hl-function">selector</span><span class="hl-punctuation">(</span><span class="hl-pseudo">:has</span><span class="hl-punctuation">(</span><span class="hl-operator">&gt;</span> <span class="hl-selector">img</span><span class="hl-punctuation">)</span><span class="hl-punctuation">)</span> <span class="hl-punctuation">{</span>
+  <span class="hl-class">.has-img</span> <span class="hl-punctuation">{</span> <span class="hl-property">color</span><span class="hl-punctuation">:</span> <span class="hl-keyword">red</span><span class="hl-punctuation">;</span> <span class="hl-punctuation">}</span>
+<span class="hl-punctuation">}</span>
+
+<span class="hl-at-rule">@container</span> <span class="hl-function">style</span><span class="hl-punctuation">(</span><span class="hl-variable">--brand</span><span class="hl-punctuation">:</span> <span class="hl-keyword">red</span><span class="hl-punctuation">)</span> <span class="hl-punctuation">{</span>
+  <span class="hl-class">.branded</span> <span class="hl-punctuation">{</span> <span class="hl-property">color</span><span class="hl-punctuation">:</span> <span class="hl-function">var</span><span class="hl-punctuation">(</span><span class="hl-variable">--brand</span><span class="hl-punctuation">)</span><span class="hl-punctuation">;</span> <span class="hl-punctuation">}</span>
+<span class="hl-punctuation">}</span>
+
+<span class="hl-at-rule">@container</span> <span class="hl-function">scroll-state</span><span class="hl-punctuation">(</span><span class="hl-property">stuck</span><span class="hl-punctuation">:</span> <span class="hl-keyword">top</span><span class="hl-punctuation">)</span> <span class="hl-punctuation">{</span>
+  <span class="hl-class">.sticky</span> <span class="hl-punctuation">{</span> <span class="hl-property">color</span><span class="hl-punctuation">:</span> <span class="hl-keyword">red</span><span class="hl-punctuation">;</span> <span class="hl-punctuation">}</span>
+<span class="hl-punctuation">}</span>
+
+<span class="hl-at-rule">@scope</span> <span class="hl-punctuation">(</span><span class="hl-class">.card</span><span class="hl-punctuation">)</span> <span class="hl-keyword">to</span> <span class="hl-punctuation">(</span><span class="hl-class">.card-footer</span><span class="hl-punctuation">)</span> <span class="hl-punctuation">{</span>
+  <span class="hl-selector">p</span> <span class="hl-punctuation">{</span> <span class="hl-property">color</span><span class="hl-punctuation">:</span> <span class="hl-keyword">red</span><span class="hl-punctuation">;</span> <span class="hl-punctuation">}</span>
+<span class="hl-punctuation">}</span>
+
+<span class="hl-class">.escaped\:foo</span> <span class="hl-punctuation">{</span> <span class="hl-property">color</span><span class="hl-punctuation">:</span> <span class="hl-keyword">\41 </span><span class="hl-punctuation">;</span> <span class="hl-punctuation">}</span>
+
+<span class="hl-class">.filler</span> <span class="hl-punctuation">{</span> <span class="hl-property">color</span><span class="hl-punctuation">:</span> <span class="hl-keyword">red</span> <span class="hl-important">! /* hi */ important</span><span class="hl-punctuation">;</span> <span class="hl-punctuation">}</span>
+
+<span class="hl-class">.bad-hex</span> <span class="hl-punctuation">{</span> <span class="hl-property">color</span><span class="hl-punctuation">:</span> <span class="hl-other">#xyzzy</span><span class="hl-punctuation">;</span> <span class="hl-punctuation">}</span>
+

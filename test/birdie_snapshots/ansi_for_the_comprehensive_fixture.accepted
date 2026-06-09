@@ -1,0 +1,107 @@
+---
+version: 2.0.0
+title: ansi for the comprehensive fixture
+file: ./test/swatch_snapshot_test.gleam
+test_name: comprehensive_ansi_snapshot_test
+---
+[3m[90m/* Comprehensive test fixture */[39m[23m[0m
+[0m[35m@import[39m[0m [0m[32m"reset.css"[39m[0m;[0m[0m
+
+[0m[35m@property[39m[0m [0m[36m--brand-color[39m[0m [0m[0m{[0m[0m
+  [0m[36msyntax[39m[0m:[0m[0m [0m[32m"<color>"[39m[0m;[0m[0m
+  [0m[36minherits[39m[0m:[0m[0m [0m[33mfalse[39m[0m;[0m[0m
+  [0m[36minitial-value[39m[0m:[0m[0m [0m[33mred[39m[0m;[0m[0m
+[0m[0m}[0m[0m
+
+[0m[35m@media[39m[0m [0m[0m([0m[36mmax-width[39m[0m:[0m[0m [0m[32m600[39m[32mpx[39m[0m)[0m[0m [0m[0m{[0m[0m
+  [0m[33m.btn[39m[0m,[0m[0m [0m[33m#header[39m[0m [0m[35m>[39m[0m [0m[33ma[39m[0m[[0m[33mtype[39m[35m=[39m[32m"text"[39m[0m][0m[0m [0m[0m{[0m[0m
+    [0m[36mcolor[39m[0m:[0m[0m [0m[32m#f00[39m[0m;[0m[0m
+    [0m[36m--brand[39m[0m:[0m[0m [0m[34mrgb[39m[0m([0m[32m255[39m[0m,[0m[0m [0m[32m0[39m[0m,[0m[0m [0m[32m0[39m[0m)[0m[0m;[0m[0m
+    [0m[36mpadding[39m[0m:[0m[0m [0m[32m10[39m[32mpx[39m[0m [0m[32m1.5[39m[32mem[39m[0m;[0m[0m
+    [0m[36mbackground[39m[0m:[0m[0m [0m[34murl[39m[0m([0m[32m"bg.png"[39m[0m)[0m[0m;[0m[0m
+    [0m[36mz-index[39m[0m:[0m[0m [0m[32m1e3[39m[0m [0m[1m[31m!important[39m[22m[0m;[0m[0m
+  [0m[0m}[0m[0m
+[0m[0m}[0m[0m
+
+[0m[33ma[39m[33m:hover[39m[33m::before[39m[0m [0m[0m{[0m[0m
+  [0m[36mcontent[39m[0m:[0m[0m [0m[32m"→"[39m[0m;[0m[0m
+  [0m[36mwidth[39m[0m:[0m[0m [0m[34mcalc[39m[0m([0m[32m100[39m[32m%[39m[0m [0m[35m-[39m[0m [0m[32m20[39m[32mpx[39m[0m)[0m[0m;[0m[0m
+[0m[0m}[0m[0m
+
+[0m[35m@supports[39m[0m [0m[0m([0m[36mdisplay[39m[0m:[0m[0m [0m[33mgrid[39m[0m)[0m[0m [0m[33mand[39m[0m [0m[0m([0m[36mcolor[39m[0m:[0m[0m [0m[33mred[39m[0m)[0m[0m [0m[0m{[0m[0m
+  [0m[33m.grid[39m[0m [0m[0m{[0m[0m [0m[36mdisplay[39m[0m:[0m[0m [0m[33mgrid[39m[0m;[0m[0m [0m[0m}[0m[0m
+[0m[0m}[0m[0m
+
+[0m[3m[90m/* === Edge cases beyond the basic fixture === */[39m[23m[0m
+
+[0m[3m[90m<!--[39m[23m[0m
+[0m[3m[90m-->[39m[23m[0m
+[0m[35m@import[39m[0m [0m[32m'theme.css'[39m[0m;[0m[0m
+[0m[35m@namespace[39m[0m [0m[33msvg[39m[0m [0m[34murl[39m[0m([0m[32mhttp://example.com/svg[39m[0m)[0m[0m;[0m[0m
+[0m[35m@layer[39m[0m [0m[33mbase[39m[0m.[0m[33mtokens[39m[0m,[0m[0m [0m[33mcomponents[39m[0m;[0m[0m
+
+[0m[35m@property[39m[0m [0m[36m---triple[39m[0m [0m[0m{[0m[0m
+  [0m[36msyntax[39m[0m:[0m[0m [0m[32m"*"[39m[0m;[0m[0m
+  [0m[36minherits[39m[0m:[0m[0m [0m[33mfalse[39m[0m;[0m[0m
+[0m[0m}[0m[0m
+
+[0m[35m@font-face[39m[0m [0m[0m{[0m[0m
+  [0m[36msrc[39m[0m:[0m[0m [0m[34murl[39m[0m([0m[32m/fonts/foo.woff2[39m[0m)[0m[0m;[0m[0m
+  [0m[36municode-range[39m[0m:[0m[0m [0m[33mU+0025-00FF[39m[0m,[0m[0m [0m[33mU+1F6??[39m[0m;[0m[0m
+[0m[0m}[0m[0m
+
+[0m[35m@page[39m[0m [0m[33m:first[39m[0m [0m[0m{[0m[0m
+  [0m[36mmargin[39m[0m:[0m[0m [0m[32m1[39m[32mcm[39m[0m;[0m[0m
+[0m[0m}[0m[0m
+
+[0m[35m@media[39m[0m [0m[0m([0m[32m400[39m[32mpx[39m[0m [0m[35m<=[39m[0m [0m[36mwidth[39m[0m [0m[35m<=[39m[0m [0m[32m600[39m[32mpx[39m[0m)[0m[0m [0m[0m{[0m[0m
+  [0m[33m*[39m[0m [0m[0m{[0m[0m [0m[36mbox-sizing[39m[0m:[0m[0m [0m[33mborder-box[39m[0m;[0m[0m [0m[0m}[0m[0m
+[0m[0m}[0m[0m
+
+[0m[33m.numbers[39m[0m [0m[0m{[0m[0m
+  [0m[36mmargin[39m[0m:[0m[0m [0m[32m.5[39m[32mem[39m[0m [0m[32m-2[39m[32mpx[39m[0m [0m[32m+1.5e-3[39m[32mrem[39m[0m;[0m[0m
+[0m[0m}[0m[0m
+
+[0m[33mli[39m[33m:nth-child[39m[0m([0m[32m2[39m[32mn[39m[32m+1[39m[0m)[0m[0m [0m[0m{[0m[0m [0m[36mcolor[39m[0m:[0m[0m [0m[33mred[39m[0m;[0m[0m [0m[0m}[0m[0m
+[0m[33mli[39m[33m:nth-child[39m[0m([0m[33mn[39m[32m+1[39m[0m)[0m[0m [0m[0m{[0m[0m [0m[36mcolor[39m[0m:[0m[0m [0m[33mred[39m[0m;[0m[0m [0m[0m}[0m[0m
+[0m[33mli[39m[33m:nth-child[39m[0m([0m[33modd[39m[0m)[0m[0m [0m[0m{[0m[0m [0m[36mcolor[39m[0m:[0m[0m [0m[33mred[39m[0m;[0m[0m [0m[0m}[0m[0m
+[0m[33mli[39m[33m:nth-child[39m[0m([0m[32m-2[39m[32mn-1[39m[0m)[0m[0m [0m[0m{[0m[0m [0m[36mcolor[39m[0m:[0m[0m [0m[33mred[39m[0m;[0m[0m [0m[0m}[0m[0m
+
+[0m[33msvg[39m[35m|[39m[33mcircle[39m[0m [0m[0m{[0m[0m [0m[36mfill[39m[0m:[0m[0m [0m[33mred[39m[0m;[0m[0m [0m[0m}[0m[0m
+[0m[33mcol[39m[0m [0m[35m||[39m[0m [0m[33mtd[39m[0m [0m[0m{[0m[0m [0m[36mbackground[39m[0m:[0m[0m [0m[33mblue[39m[0m;[0m[0m [0m[0m}[0m[0m
+
+[0m[33m.parent[39m[0m [0m[0m{[0m[0m
+  [0m[36mcolor[39m[0m:[0m[0m [0m[33mred[39m[0m;[0m[0m
+  [0m[33m&[39m[0m [0m[33m.child[39m[0m [0m[0m{[0m[0m [0m[36mcolor[39m[0m:[0m[0m [0m[33mblue[39m[0m;[0m[0m [0m[0m}[0m[0m
+  [0m[33m:hover[39m[0m [0m[0m{[0m[0m [0m[36mcolor[39m[0m:[0m[0m [0m[33mgreen[39m[0m;[0m[0m [0m[0m}[0m[0m
+  [0m[33mspan[39m[0m [0m[0m{[0m[0m [0m[36mcolor[39m[0m:[0m[0m [0m[33mpurple[39m[0m;[0m[0m [0m[0m}[0m[0m
+  [0m[0m[[0m[33mdata-foo[39m[35m=[39m[32mbar[39m[0m [0m[33mi[39m[0m][0m[0m [0m[0m{[0m[0m [0m[36mcolor[39m[0m:[0m[0m [0m[33morange[39m[0m;[0m[0m [0m[0m}[0m[0m
+  [0m[33m#id-child[39m[0m [0m[0m{[0m[0m [0m[36mcolor[39m[0m:[0m[0m [0m[33mpink[39m[0m;[0m[0m [0m[0m}[0m[0m
+[0m[0m}[0m[0m
+
+[0m[33m.grid-container[39m[0m [0m[0m{[0m[0m
+  [0m[36mgrid-template-columns[39m[0m:[0m[0m [0m[0m[[0m[33mstart[39m[0m][0m[0m [0m[32m1[39m[32mfr[39m[0m [0m[0m[[0m[33mend[39m[0m][0m[0m;[0m[0m
+[0m[0m}[0m[0m
+
+[0m[35m@supports[39m[0m [0m[34mselector[39m[0m([0m[33m:has[39m[0m([0m[35m>[39m[0m [0m[33mimg[39m[0m)[0m[0m)[0m[0m [0m[0m{[0m[0m
+  [0m[33m.has-img[39m[0m [0m[0m{[0m[0m [0m[36mcolor[39m[0m:[0m[0m [0m[33mred[39m[0m;[0m[0m [0m[0m}[0m[0m
+[0m[0m}[0m[0m
+
+[0m[35m@container[39m[0m [0m[34mstyle[39m[0m([0m[36m--brand[39m[0m:[0m[0m [0m[33mred[39m[0m)[0m[0m [0m[0m{[0m[0m
+  [0m[33m.branded[39m[0m [0m[0m{[0m[0m [0m[36mcolor[39m[0m:[0m[0m [0m[34mvar[39m[0m([0m[36m--brand[39m[0m)[0m[0m;[0m[0m [0m[0m}[0m[0m
+[0m[0m}[0m[0m
+
+[0m[35m@container[39m[0m [0m[34mscroll-state[39m[0m([0m[36mstuck[39m[0m:[0m[0m [0m[33mtop[39m[0m)[0m[0m [0m[0m{[0m[0m
+  [0m[33m.sticky[39m[0m [0m[0m{[0m[0m [0m[36mcolor[39m[0m:[0m[0m [0m[33mred[39m[0m;[0m[0m [0m[0m}[0m[0m
+[0m[0m}[0m[0m
+
+[0m[35m@scope[39m[0m [0m[0m([0m[33m.card[39m[0m)[0m[0m [0m[33mto[39m[0m [0m[0m([0m[33m.card-footer[39m[0m)[0m[0m [0m[0m{[0m[0m
+  [0m[33mp[39m[0m [0m[0m{[0m[0m [0m[36mcolor[39m[0m:[0m[0m [0m[33mred[39m[0m;[0m[0m [0m[0m}[0m[0m
+[0m[0m}[0m[0m
+
+[0m[33m.escaped\:foo[39m[0m [0m[0m{[0m[0m [0m[36mcolor[39m[0m:[0m[0m [0m[33m\41 [39m[0m;[0m[0m [0m[0m}[0m[0m
+
+[0m[33m.filler[39m[0m [0m[0m{[0m[0m [0m[36mcolor[39m[0m:[0m[0m [0m[33mred[39m[0m [0m[1m[31m! /* hi */ important[39m[22m[0m;[0m[0m [0m[0m}[0m[0m
+
+[0m[33m.bad-hex[39m[0m [0m[0m{[0m[0m [0m[36mcolor[39m[0m:[0m[0m [0m[0m#xyzzy[0m[0m;[0m[0m [0m[0m}[0m[0m
+[0m
